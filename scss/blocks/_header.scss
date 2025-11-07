@@ -1,0 +1,90 @@
+.header {
+    padding-top: 23px;
+    min-height: 100px;
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+    }
+    &__logo {
+        width: 96px;
+        height: 100px;
+        img {
+            width: 100%;
+            cursor: pointer;
+        }
+    }
+    &__menu {
+        margin-top: 32px;
+    }
+    &__list{
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        li {
+            display: block;
+            position: relative;
+            margin-right: 22px;
+            padding-top: 4px;
+            &:hover a {
+                padding-bottom: 4px;
+                color: $main-color;
+                border-bottom: 1px solid $main-color;
+            }
+            &::after {
+                content: '';
+                position: absolute;
+                right: -12px;
+                top: 3px;
+                height: 23px;
+                width: 1px;
+                border-right: 1px dotted #fff;
+            }
+            &:last-child {
+                margin-right: 0;
+                &::after {
+                    content: '';
+                    border-right: 0;
+                }
+            }
+        }
+        a {
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 400;
+            cursor: pointer;
+            padding: 0 2px;
+            transition: 0.3s all;
+        }
+    }
+    &__contact {
+        display: flex;
+        flex-flow: column wrap;
+        height: 45px;
+        width: 342px;
+        margin-top: 21px;
+        justify-content: center;
+    }
+    &__descr {
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 300;
+        text-align: right;
+        margin-right: 18px;
+    }
+    &__phone {
+        text-align: right;
+        margin-right: 19px;
+        a {
+            color: #ffffff;
+            font-size: 19px;
+            font-weight: 700;
+            transition: 0.3s all;
+            &:hover {
+                color: $main-color;
+                text-decoration: underline;
+            }
+        }
+    }
+}
+

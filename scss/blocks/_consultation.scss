@@ -1,0 +1,71 @@
+.consultation {
+    min-height: 372px;
+    background-color: #ffffff;
+    padding: 35px 0 80px;
+    &__title {
+        color: #3a3a3a;
+        font-size: 28px;
+        font-weight: 400;
+        text-align: center;
+        margin-bottom: 72px;
+    }
+    &__form {
+        width: 100%;
+        min-height: 166px;
+        border: 1px solid rgba(137, 137, 137, 0.4);
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+    &__overlay {
+        width: 122px;
+        height: 102px;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        transform: translateY(-50%);
+        &_two {
+            width: 206px;
+            height: 45px;
+            top: 100%;
+        }
+    }
+    &__img {
+        width: 102px;
+        height: 102px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid $main-color;
+        border-radius: 50%;
+        img {
+            filter: invert(48%) sepia(88%) saturate(824%) hue-rotate(327deg) brightness(93%) contrast(100%);
+        }
+    }
+    &__inp {
+        margin: 70px 3px 0;
+        input {
+            width: 268px;
+            height: 45px;
+            border: 1px solid rgba(0, 0, 0, 0.21);
+            background-color: #ffffff;
+            border-radius: 45px;
+            padding-left: 28px;
+            transition: 0.4s all;
+            &:hover {
+                border: 1px solid $main-color;
+                box-shadow: 0 0 5px 5px $main-color;
+            }
+            &:active, 
+            &:focus {
+                outline: 0;
+                outline-offset: 0;
+                border: 1px solid $main-color;
+                box-shadow: none;
+            }
+        }
+    }
+}

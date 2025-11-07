@@ -1,0 +1,23 @@
+.china {
+    min-height: 342px;
+    padding: 58px 0 75px;
+    background: url('../img/bg/bg2.webp') center center/cover no-repeat;
+    &__img {
+        width: 102px;
+        height: 102px;
+        margin: 0 auto 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #ffffff;
+        border-radius: 50%;
+        // img {
+        //     margin-top: 21px;
+        //     width: 48px;
+        //     height: 51px;
+        // }
+    }
+    &__subtitle {
+        margin: 10px 77px 0;
+    }
+}

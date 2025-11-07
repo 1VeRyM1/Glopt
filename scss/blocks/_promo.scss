@@ -1,0 +1,92 @@
+.promo {
+    min-height: 680px;
+    background: url('../img/bg/bg1.webp') center center/cover no-repeat;
+    // margin-top: -123px;
+    padding-bottom: 80px;
+    span {
+        position: relative;
+        margin-top: 35px;
+        font-size: 40px;
+        line-height: 12px;
+        color: #fff;
+        &::after {
+            content: '';
+            position: absolute;
+            top: 43%;
+            left: 25px;
+            background-color: #fff;
+            width: 388px;
+            height: 1px;
+        }
+        &::before {
+            content: '';
+            position: absolute;
+            top: 43%;
+            right: 25px;
+            background-color: #fff;
+            width: 388px;
+            height: 1px;
+        }
+    }
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    &__basis {
+        text-align: center;
+        margin-top: 9px;
+    }
+    &__pretitle {
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 300;
+    }
+    &__title {
+        color: $main-color;
+        margin-top: 18px;
+        line-height: 1;
+        font-family: "Roboto-Condensed";
+        font-size: 72px;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+    &__subtitle {
+        color: #ffffff;
+        margin-top: 7px;
+        font-family: "Roboto-Condensed";
+        font-size: 42px;
+        font-weight: 400;
+        text-transform: uppercase;
+    }
+    &__items {
+        margin-top: 35px;
+        margin-bottom: 39px;
+        display: flex;
+        justify-content: space-between;
+    }
+    &__item {
+        display: flex;
+        flex: 0 1 23%;
+        flex-direction: column;
+        align-items: center;
+    }
+    &__icon {
+        display: flex;
+        align-items: center;
+        height: 63px;
+        img {
+            filter: invert(100%) sepia(61%) saturate(2%) hue-rotate(256deg) brightness(111%) contrast(101%);
+        }
+    }
+    &__descr {
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 22px;
+        text-align: center;
+        hyphens: auto;
+    }
+}
+
+

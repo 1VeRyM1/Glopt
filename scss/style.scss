@@ -1,0 +1,51 @@
+@import 'base/variables';
+@import 'fonts.scss';
+
+* {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    cursor: default;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.go-top {
+    cursor: pointer;
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 70px;
+    height: 70px;
+    transition: all .4s;
+    img {
+        width: 100%;
+    }
+    &:hover {
+        transform: translateY(-20%);
+    }
+}
+.go-top--show {
+    display: block;
+  }
+
+@import 'blocks/title.scss';
+@import 'blocks/subtitle.scss';
+@import 'blocks/button.scss';
+@import 'blocks/header.scss';
+@import 'blocks/promo.scss';
+@import 'blocks/advantages.scss';
+@import 'blocks/wmd.scss';
+@import 'blocks/china.scss';
+@import 'blocks/price.scss';
+@import 'blocks/consultation.scss';
+@import 'blocks/manager.scss';
+@import 'blocks/scheme.scss';
+@import 'blocks/question.scss';
+@import 'blocks/footer.scss';
